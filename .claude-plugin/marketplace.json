@@ -1,0 +1,15 @@
+{
+  "name": "ssych-rules",
+  "owner": {
+    "name": "Savva Sicevs",
+    "url": "https://ssych.com"
+  },
+  "plugins": [
+    {
+      "name": "ssych-rules",
+      "source": "./",
+      "description": "The free ssych house style rules for landing pages and product screens."
+    }
+  ],
+  "description": "The free ssych house style rules as a Claude plugin."
+}

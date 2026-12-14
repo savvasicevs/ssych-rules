@@ -1,0 +1,14 @@
+{
+  "name": "ssych-rules",
+  "displayName": "ssych design rules",
+  "version": "1.0.0",
+  "description": "The free ssych house style rules for landing pages and product screens: the look, visuals, motion and copy, written for AI agents.",
+  "author": {
+    "name": "Savva Sicevs",
+    "url": "https://ssych.com"
+  },
+  "homepage": "https://ssych.com/design.md",
+  "repository": "https://github.com/savvasicevs/ssych-rules",
+  "license": "MIT",
+  "keywords": ["design", "landing page", "ui", "style guide", "dark ui"]
+}
