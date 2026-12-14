@@ -10,5 +10,15 @@
   "homepage": "https://ssych.com/design.md",
   "repository": "https://github.com/savvasicevs/ssych-rules",
   "license": "MIT",
-  "keywords": ["design", "landing page", "ui", "style guide", "dark ui"]
+  "keywords": [
+    "design",
+    "landing page",
+    "ui",
+    "style guide",
+    "dark ui"
+  ],
+  "privacyPolicyUrl": "https://ssych.com/privacy",
+  "termsOfServiceUrl": "https://ssych.com/terms",
+  "supportUrl": "https://github.com/savvasicevs/ssych-rules/issues",
+  "documentationUrl": "https://ssych.com/design.md"
 }
